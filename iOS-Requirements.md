@@ -1,4 +1,3 @@
-# iOS Requirements
 
 숙소 탭, 즐겨찾기 탭, 예약 탭으로 구성
 
